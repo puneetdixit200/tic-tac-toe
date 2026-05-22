@@ -81,6 +81,7 @@ const checkWinner = () => {
         {
             if(pos1Val === pos2Val && pos2Val === pos3Val)
             {
+                isWinnerFound = true;
                 showWinner(pos1Val);
                 disableBoxes();
                 break;
