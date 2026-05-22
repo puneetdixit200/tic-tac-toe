@@ -53,8 +53,6 @@ We have set up several beginner-friendly issues in the "Issues" tab. Your goal i
     ```
 6.  **Submit a Pull Request (PR):** Go to the original repository and click "Compare & pull request". Fill out the PR template explaining your changes.
 
-Happy coding and thank you for participating in the workshop!
-
 ## Queries & Contact
 
 If you have any questions or queries regarding this workshop or repository, feel free to reach out:
@@ -64,3 +62,4 @@ If you have any questions or queries regarding this workshop or repository, feel
 *   **GitHub:** [KhushieMohod](https://github.com/KhushieMohod)
 *   **LinkedIn:** [Khushie Mohod](https://www.linkedin.com/in/khushie-mohod-94453531a/)
 
+Happy coding and thank you for participating in the workshop!
